@@ -5,3 +5,10 @@
     puts 'bar'
   end
 ```
+
+
+```r
+    test_fun <- function(x,y){
+     y = x + 1
+}
+```
